@@ -2,20 +2,20 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+| Version | Supported |
+| ------- | --------- |
+| 1.0.x | Yes |
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Scope
+
+Neon Serpent is an offline, single-player educational desktop game. It does
+not open network connections, process untrusted input files, or require
+credentials.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
-
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+If you find a problem in this project, please report it privately to the
+project author or course instructor rather than posting exploit details in a
+public issue. Include the version, Python version, operating system and the
+steps needed to reproduce the issue. Reports are reviewed on a best-effort
+basis as part of the Senior Capstone Project.
